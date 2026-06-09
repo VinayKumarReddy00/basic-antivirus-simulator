@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+quarantine/
+reports/pdf_reports/
+
+.vscode/
+
+*.exe
+*.log
