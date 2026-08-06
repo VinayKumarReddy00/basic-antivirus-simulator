@@ -23,5 +23,10 @@
         "time": "19-06-2026 14:50:35",
         "report": "talha.html -> MALICIOUS\nHash:\nd7d25682e2dfc74a452371f016437890f0f06bb6f0e63112a28c29ed844a4266\nMoved To:\nC:\\Quarantine\\talha.html\n",
         "pdf": "reports/pdf_reports\\report_20260619_145035.pdf"
+    },
+    {
+        "time": "06-08-2026 19:54:36",
+        "report": "import hashlib.py -> SAFE\nHash:\na14670f5a4938084cbe97e8dff087ffc7e04d38c3474133aa4bf447cb12c9599\n",
+        "pdf": "reports/pdf_reports\\report_20260806_195436.pdf"
     }
 ]
