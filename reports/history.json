@@ -13,5 +13,15 @@
         "time": "08-06-2026 19:34:35",
         "report": "talha.html -> MALICIOUS\nHash:\nd7d25682e2dfc74a452371f016437890f0f06bb6f0e63112a28c29ed844a4266\nMoved To:\nC:\\Quarantine\\talha.html\n",
         "pdf": "reports/pdf_reports\\report_20260608_193435.pdf"
+    },
+    {
+        "time": "19-06-2026 14:44:53",
+        "report": "talha.html -> MALICIOUS\nHash:\nd7d25682e2dfc74a452371f016437890f0f06bb6f0e63112a28c29ed844a4266\nMoved To:\nC:\\Quarantine\\talha.html\n",
+        "pdf": "reports/pdf_reports\\report_20260619_144453.pdf"
+    },
+    {
+        "time": "19-06-2026 14:50:35",
+        "report": "talha.html -> MALICIOUS\nHash:\nd7d25682e2dfc74a452371f016437890f0f06bb6f0e63112a28c29ed844a4266\nMoved To:\nC:\\Quarantine\\talha.html\n",
+        "pdf": "reports/pdf_reports\\report_20260619_145035.pdf"
     }
 ]
